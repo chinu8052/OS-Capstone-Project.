@@ -1,6 +1,6 @@
 # OS Resource Studio
 
-**Name:** Divesh Kinha · **Roll No:** 2401010077 · **Program:** B.Tech CSE Core
+**Name:** Somya Singh · **Roll No:** 2401010108 · **Program:** B.Tech CSE Core
 
 An interactive, academic-styled Operating Systems Resource Management Studio built with **Python**, **Streamlit**, and **Plotly**. It unifies four core OS subsystems—**CPU Scheduling**, **Contiguous Memory Allocation**, **Deadlock Avoidance (Banker's Algorithm)**, and **Disk Head Scheduling**—into a single, reproducible workbench driven by a shared JSON workload contract.
 
@@ -21,15 +21,6 @@ An interactive, academic-styled Operating Systems Resource Management Studio bui
 5. [Unified JSON Input Contract](#unified-json-input-contract)
 6. [Visualization Engine (`utils/charts.py`)](#visualization-engine-utilschartspy)
 7. [Automated Testing (`tests/test_core.py`)](#automated-testing-teststest_corepy)
-
----
-
-## Features & Design System
-
-The interface is styled after a printed academic lab report:
-- **Color Palette:** Warm paper-white canvas (`#FBFAF7`), pure white panels (`#FFFFFF`), ink-black headings (`#1A1A1A`), hairline rules (`#DAD5C9`), and an academic navy accent (`#1F4E79`). Semantic callouts use moss green (`#3F6B4F`), ochre (`#8C5A1B`), and brick red (`#8C2F1B`).
-- **Typography:** `Source Serif 4` for headings and metric values, `Inter` for body prose, and `IBM Plex Mono` (`tabular-nums`) for labels, tables, and chart axes.
-- **Print-Safe Charts:** All Plotly figures use white backgrounds, hairline grids (`#E7E2D8`), direct annotations, and a muted 8-color categorical palette with `#B9B2A3` reserved for idle/free segments.
 
 ---
 
